@@ -1,0 +1,239 @@
+/* --- Premium Cyberpunk Footer --- */
+.footer-premium {
+  position: relative;
+  margin-top: 5rem;
+  background: rgba(21, 26, 37, 0.4);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  border-radius: 16px;
+  overflow: hidden;
+  font-family: 'Inter', sans-serif;
+}
+
+.footer-glow-line {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #00C9FF, #92FE9D, transparent);
+  box-shadow: 0 0 15px rgba(0, 201, 255, 0.5);
+}
+
+.footer-main-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 3rem;
+  padding: 3rem 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 1rem 0;
+  font-size: 1.5rem;
+  color: #fff;
+  text-shadow: 0 0 10px rgba(0, 201, 255, 0.3);
+}
+
+.icon-neon {
+  color: #00C9FF;
+  filter: drop-shadow(0 0 8px rgba(0, 201, 255, 0.8));
+}
+
+.footer-description {
+  color: #848e9c;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 8px;
+  background: #151a25;
+  color: #848e9c;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.3s ease;
+}
+
+.social-btn:hover {
+  color: #00C9FF;
+  border-color: #00C9FF;
+  box-shadow: 0 0 12px rgba(0, 201, 255, 0.2);
+  transform: translateY(-3px);
+}
+
+.footer-links-group h3, .footer-contact-section h3 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 0 0 1.2rem 0;
+  letter-spacing: 0.5px;
+}
+
+.footer-links-group ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+}
+
+.footer-links-group a {
+  color: #848e9c;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.2s ease, text-shadow 0.2s ease;
+}
+
+.footer-links-group a:hover {
+  color: #00C9FF;
+  text-shadow: 0 0 8px rgba(0, 201, 255, 0.4);
+}
+
+.status-indicator {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 1rem;
+  background: rgba(14, 203, 129, 0.05);
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid rgba(14, 203, 129, 0.2);
+  width: fit-content;
+}
+
+.pulse-ring {
+  width: 8px;
+  height: 8px;
+  background-color: #0ecb81;
+  border-radius: 50%;
+  box-shadow: 0 0 8px #0ecb81;
+  animation: pulse-animation 2s infinite;
+}
+
+@keyframes pulse-animation {
+  0% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(14, 203, 129, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 6px rgba(14, 203, 129, 0); }
+  100% { transform: scale(0.9); box-shadow: 0 0 0 0 rgba(14, 203, 129, 0); }
+}
+
+.status-text-green {
+  color: #0ecb81;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.server-ping {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #848e9c;
+  font-size: 0.85rem;
+  margin-bottom: 1rem;
+}
+
+.server-ping span {
+  color: #00C9FF;
+  font-family: monospace;
+}
+
+.support-email {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #848e9c;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.2s;
+}
+
+.support-email:hover {
+  color: #fff;
+}
+
+.footer-bottom-bar {
+  border-top: 1px solid rgba(255, 255, 255, 0.05);
+  padding: 0 2rem;
+  background-color: rgba(0, 0, 0, 0.2);
+}
+
+.disclaimer-premium {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 0;
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+}
+
+.shield-icon {
+  color: #f6465d;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.disclaimer-premium p {
+  margin: 0;
+  font-size: 0.8rem;
+  color: rgba(132, 142, 156, 0.7);
+  line-height: 1.5;
+}
+
+.disclaimer-premium strong {
+  color: #848e9c;
+}
+
+.copyright-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1.5rem 0;
+  font-size: 0.85rem;
+  color: #848e9c;
+}
+
+@media (min-width: 768px) {
+  .copyright-area {
+    flex-direction: row;
+  }
+}
+
+.legal-links {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.legal-links a {
+  color: #848e9c;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.legal-links a:hover {
+  color: #fff;
+}
+
+.separator {
+  color: rgba(255, 255, 255, 0.1);
+}
